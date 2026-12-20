@@ -35,6 +35,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .wrap{max-width:84rem;margin:0 auto;padding:0 clamp(1.5rem,4vw,3rem)}
 header{display:flex;justify-content:space-between;align-items:center;padding:1.75rem 0}
 header a{text-decoration:none;font-weight:500}
+.brand{display:inline-flex;line-height:0}
+.logo{height:2.6rem;width:auto;display:block}
 nav{display:flex;gap:1.5rem;color:var(--muted)}
 nav a:hover{color:var(--ink)}
 .hero{padding:clamp(3rem,8vw,6rem) 0 clamp(2rem,5vw,3.5rem)}
@@ -97,7 +99,7 @@ section{padding:3rem 0}
 <body>
 <div class="wrap">
   <header>
-    <a href="#top">Khoa Nguyen</a>
+    <a href="#top" class="brand" aria-label="Khoa Nguyen, back to top"><svg class="logo" viewBox="9 9 202 182" role="img" aria-label="Khoa Nguyen" xmlns="http://www.w3.org/2000/svg"><path d="M14 54 V14 H54" stroke="currentColor" stroke-width="9" fill="none" stroke-linecap="square"/><path d="M166 14 H206 V54" stroke="currentColor" stroke-width="9" fill="none" stroke-linecap="square"/><path d="M14 146 V186 H54" stroke="currentColor" stroke-width="9" fill="none" stroke-linecap="square"/><path d="M206 146 V186 H166" stroke="currentColor" stroke-width="9" fill="none" stroke-linecap="square"/><path d="M51.5966796875 138.0H65.4326171875V119.58203125L74.2822265625 109.294921875L93.1943359375 138.0H109.1416015625L83.4013671875 99.99609375L108.4677734375 71.06640625H91.8916015625L75.3603515625 90.3828125C72.0361328125 94.380859375 68.7119140625 98.333984375 65.4326171875 102.287109375V71.06640625H51.5966796875ZM111.6669921875 138.0H125.5029296875V106.958984375C125.5029296875 104.083984375 125.4580078125 98.37890625 125.1884765625 91.37109375C128.9619140625 98.154296875 132.3759765625 103.94921875 134.3076171875 107.00390625L153.8037109375 138.0H168.4033203125V71.06640625H154.6123046875V104.173828125C154.6123046875 107.00390625 154.6572265625 112.529296875 154.8369140625 117.6953125C152.1865234375 112.888671875 149.3115234375 107.8125 147.7392578125 105.296875L126.2216796875 71.06640625H111.6669921875Z" fill="currentColor"/></svg></a>
     <nav><a href="#travel">Travel</a><a href="#elsewhere">Say hi</a><button type="button" class="theme" id="theme" aria-label="Switch to dark mode"></button></nav>
   </header>
 
